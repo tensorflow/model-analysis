@@ -318,30 +318,30 @@ setup_args = {
     # protobuf) with TF.
     "install_requires": [
         # Sort alphabetically
-        "absl-py>=0.9,<2.0.0",
+        "absl-py>=0.9,<3.0.0",
         "apache-beam[gcp]>=2.53,<3",
         "ipython>=7,<9",
         "ipywidgets>=7,<9",
         "numpy>=1.23.5",
         "pandas>=1.0,<3",
         "pillow>=9.4.0",
-        "protobuf>=6.31.1",
+        "protobuf>=6.31.1,<8.0.0",
         "pyarrow>14",
         "rouge-score>=0.1.2,<2",
         "sacrebleu>=2.3,<4",
         "scipy>=1.4.1,<2",
         "six>=1.12,<2",
-        "tensorflow>=2.21.0",
+        "tensorflow>=2.22.0,<2.23.0",
         "tensorflow-estimator>=2.10",
         "tensorflow-metadata"
         + select_constraint(
-            default=">=1.21.0,<1.22.0",
+            default=">=1.22.0,<1.23.0",
             nightly=">=1.22.0.dev",
             git_master="@git+https://github.com/tensorflow/metadata@master",
         ),
         "tfx-bsl"
         + select_constraint(
-            default=">=1.21.0,<1.22.0",
+            default=">=1.22.0,<1.23.0",
             nightly=">=1.22.0.dev",
             git_master="@git+https://github.com/tensorflow/tfx-bsl@master",
         ),
@@ -351,7 +351,7 @@ setup_args = {
         "all": [*_make_extra_packages_tfjs(), *_make_docs_packages()],
         "docs": _make_docs_packages(),
     },
-    "python_requires": ">=3.10,<3.14",
+    "python_requires": ">=3.10,<3.15",
     "packages": find_packages(),
     "zip_safe": False,
     "cmdclass": {
@@ -377,6 +377,7 @@ setup_args = {
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
         "Programming Language :: Python :: 3 :: Only",
         "Topic :: Scientific/Engineering",
         "Topic :: Scientific/Engineering :: Mathematics",
