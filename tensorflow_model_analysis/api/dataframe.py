@@ -20,7 +20,7 @@ from typing import Any, Dict, Iterable, Iterator, List, Optional, Tuple, Union
 
 import numpy as np
 import pandas as pd
-from google.protobuf import descriptor, message, wrappers_pb2
+from google.protobuf import message, wrappers_pb2
 
 from tensorflow_model_analysis.proto import metrics_for_slice_pb2
 
@@ -119,10 +119,7 @@ def _flatten_proto(
     """
 
     def _is_repeated_field(parent, field_name):
-        return (
-            parent.DESCRIPTOR.fields_by_name[field_name].label
-            == descriptor.FieldDescriptor.LABEL_REPEATED
-        )
+        return parent.DESCRIPTOR.fields_by_name[field_name].is_repeated
 
     def _flatten_proto_in(
         parent: message.Message,
