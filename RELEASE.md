@@ -1,6 +1,6 @@
 <!-- mdlint off(HEADERS_TOO_MANY_H1) -->
 
-# Current Version (Still in Development)
+# Version 0.53.0
 
 ## Major Features and Improvements
 
@@ -13,6 +13,7 @@
 ## Bug fixes and other Changes
 
 *   Adjusted `SizeEstimator` baseline `discounted_references` for Python 3.14 borrowed-reference `sys.getrefcount()` semantics.
+*   Replaced removed `FieldDescriptor.label == LABEL_REPEATED` with `.is_repeated` in `dataframe.py` for Protobuf 7.x compatibility.
 
 ## Breaking Changes
 
