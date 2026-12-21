@@ -56,7 +56,10 @@ class SizeEstimator:
         # of combining where there are no fanouts).
         # TODO(b/162743769): Possibly adjust the value of discounted_references
         # based on telemetry.
-        discounted_references = 3
+        # In Python 3.14+, borrowed references (PEP / LOAD_FAST_BORROW) avoid
+        # incrementing refcounts when passing local variables to update() and
+        # sys.getrefcount(), reducing the baseline refcount by 2.
+        discounted_references = 1 if sys.version_info >= (3, 14) else 3
         unamortized_size = self._size_fn(value)
         refcount = sys.getrefcount(value)
         amortized_size = int(

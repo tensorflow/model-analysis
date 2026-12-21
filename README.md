@@ -2,7 +2,7 @@
 
 # TensorFlow Model Analysis
 
-[![Python](https://img.shields.io/badge/python%20-3.9%7C3.10%7C3.11-blue)](https://github.com/tensorflow/model-analysis)
+[![Python](https://img.shields.io/badge/python%7C3.10%7C3.11%7C3.12%7C3.13%7C3.14-blue)](https://github.com/tensorflow/model-analysis)
 [![PyPI](https://badge.fury.io/py/tensorflow-model-analysis.svg)](https://badge.fury.io/py/tensorflow-model-analysis)
 [![Documentation](https://img.shields.io/badge/api-reference-blue.svg)](https://www.tensorflow.org/tfx/model_analysis/api_docs/python/tfma)
 
@@ -215,7 +215,7 @@ combinations may also work.
 
 |tensorflow-model-analysis                                                            |apache-beam[gcp]|pyarrow   |tensorflow         |tensorflow-metadata |tfx-bsl   |
 |------------------------------------------------------------------------------------ |----------------|----------|-------------------|--------------------|----------|
-|[GitHub master](https://github.com/tensorflow/model-analysis/blob/master/RELEASE.md) | 2.65.0         | 14.0.1   | nightly (2.x)     | 1.21.0             | 1.21.0   |
+|[GitHub master](https://github.com/tensorflow/model-analysis/blob/master/RELEASE.md) | 2.78.0         | 14.0.1   | nightly (2.x)     | 1.22.0             | 1.22.0   |
 |[0.52.0](https://github.com/tensorflow/model-analysis/blob/v0.52.0/RELEASE.md)       | 2.65.0         | 14.0.1   | 2.21              | 1.21.0             | 1.21.0   |
 |[0.48.0](https://github.com/tensorflow/model-analysis/blob/v0.48.0/RELEASE.md)       | 2.65.0         | 10.0.1   | 2.17              | 1.17.1             | 1.17.1   |
 |[0.47.1](https://github.com/tensorflow/model-analysis/blob/v0.47.1/RELEASE.md)       | 2.60.0         | 10.0.1   | 2.16              | 1.16.1             | 1.16.1   |

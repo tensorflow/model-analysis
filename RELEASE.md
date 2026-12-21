@@ -4,11 +4,15 @@
 
 ## Major Features and Improvements
 
-*   N/A
+*   Adds official support for Python 3.14.
+*   Depends on `tensorflow>=2.22.0,<2.23.0`.
+*   Depends on `protobuf>=6.31.1,<8.0.0`.
+*   Depends on `absl-py>=0.9,<3.0.0`.
+*   Depends on `tensorflow-metadata>=1.22.0,<1.23.0` and `tfx-bsl>=1.22.0,<1.23.0`.
 
 ## Bug fixes and other Changes
 
-*   N/A
+*   Adjusted `SizeEstimator` baseline `discounted_references` for Python 3.14 borrowed-reference `sys.getrefcount()` semantics.
 
 ## Breaking Changes
 
