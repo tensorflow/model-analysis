@@ -4,6 +4,24 @@
 
 ## Major Features and Improvements
 
+*   N/A
+
+## Bug fixes and other Changes
+
+*   N/A
+
+## Breaking Changes
+
+*   N/A
+
+## Deprecations
+
+*   N/A
+
+# Version 0.53.0
+
+## Major Features and Improvements
+
 *   Adds official support for Python 3.14.
 *   Depends on `tensorflow>=2.22.0,<2.23.0`.
 *   Depends on `protobuf>=6.31.1,<8.0.0`.
@@ -13,6 +31,7 @@
 ## Bug fixes and other Changes
 
 *   Adjusted `SizeEstimator` baseline `discounted_references` for Python 3.14 borrowed-reference `sys.getrefcount()` semantics.
+*   Replaced removed `FieldDescriptor.label == LABEL_REPEATED` with `.is_repeated` in `dataframe.py` for Protobuf 7.x compatibility.
 
 ## Breaking Changes
 
